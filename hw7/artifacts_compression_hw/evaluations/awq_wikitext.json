@@ -1,0 +1,21 @@
+{
+  "run": "awq_wikitext",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/awq_wikitext",
+  "configuration": {
+    "name": "awq_wikitext",
+    "method": "awq",
+    "calibration": "wikitext",
+    "bits": 4,
+    "group_size": 128,
+    "symmetric": true,
+    "samples": 128
+  },
+  "size_gib": 1.8362448066473007,
+  "quality": 0.1513879654255319,
+  "intent_accuracy": 0.20703125,
+  "slot_micro_f1": 0.09574468085106383,
+  "frame_exact_match": 0.046875,
+  "valid_json_rate": 0.640625,
+  "n": 256
+}

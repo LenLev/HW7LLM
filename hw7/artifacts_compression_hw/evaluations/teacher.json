@@ -1,0 +1,11 @@
+{
+  "run": "teacher",
+  "decoding": "greedy",
+  "model": "Qwen/Qwen3-32B",
+  "quality": 0.5755266152309059,
+  "intent_accuracy": 0.78515625,
+  "slot_micro_f1": 0.36589698046181174,
+  "frame_exact_match": 0.3125,
+  "valid_json_rate": 0.9765625,
+  "n": 256
+}

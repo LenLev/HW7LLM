@@ -1,0 +1,50 @@
+[
+  {
+    "path": "quantized/awq_asym_unsupported",
+    "tensors_verified": 899
+  },
+  {
+    "path": "quantized/awq_massive",
+    "tensors_verified": 703
+  },
+  {
+    "path": "quantized/awq_wikitext",
+    "tensors_verified": 703
+  },
+  {
+    "path": "quantized/gptq_g128",
+    "tensors_verified": 703
+  },
+  {
+    "path": "quantized/gptq_g32",
+    "tensors_verified": 703
+  },
+  {
+    "path": "quantized/gptq_keep_edges",
+    "tensors_verified": 675
+  },
+  {
+    "path": "quantized/smoothquant_05",
+    "tensors_verified": 507
+  },
+  {
+    "path": "baseline",
+    "tensors_verified": 310
+  },
+  {
+    "path": "quantized/smoothquant_08",
+    "tensors_verified": 507
+  },
+  {
+    "path": "student_runs/n128_lr2e5",
+    "tensors_verified": 310
+  },
+  {
+    "path": "student_runs/n1024_lr2e5",
+    "tensors_verified": 310
+  },
+  {
+    "path": "student_runs/n1024_lr5e5",
+    "tensors_verified": 310
+  }
+]

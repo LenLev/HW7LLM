@@ -1,0 +1,21 @@
+{
+  "run": "gptq_g32",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/gptq_g32",
+  "configuration": {
+    "name": "gptq_g32",
+    "method": "gptq",
+    "calibration": "massive",
+    "bits": 4,
+    "group_size": 32,
+    "symmetric": true,
+    "samples": 128
+  },
+  "size_gib": 1.8977682664990425,
+  "quality": 0.18256280266343827,
+  "intent_accuracy": 0.234375,
+  "slot_micro_f1": 0.13075060532687652,
+  "frame_exact_match": 0.03515625,
+  "valid_json_rate": 0.45703125,
+  "n": 256
+}

@@ -1,0 +1,21 @@
+{
+  "run": "gptq_g128",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/gptq_g128",
+  "configuration": {
+    "name": "gptq_g128",
+    "method": "gptq",
+    "calibration": "massive",
+    "bits": 4,
+    "group_size": 128,
+    "symmetric": true,
+    "samples": 128
+  },
+  "size_gib": 1.8362448066473007,
+  "quality": 0.17205034289276808,
+  "intent_accuracy": 0.234375,
+  "slot_micro_f1": 0.10972568578553615,
+  "frame_exact_match": 0.01953125,
+  "valid_json_rate": 0.3828125,
+  "n": 256
+}

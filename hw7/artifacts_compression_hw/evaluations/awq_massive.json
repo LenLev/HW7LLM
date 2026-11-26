@@ -1,0 +1,21 @@
+{
+  "run": "awq_massive",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/awq_massive",
+  "configuration": {
+    "name": "awq_massive",
+    "method": "awq",
+    "calibration": "massive",
+    "bits": 4,
+    "group_size": 128,
+    "symmetric": true,
+    "samples": 128
+  },
+  "size_gib": 1.8362448066473007,
+  "quality": 0.1447910252463054,
+  "intent_accuracy": 0.23046875,
+  "slot_micro_f1": 0.059113300492610835,
+  "frame_exact_match": 0.0390625,
+  "valid_json_rate": 0.7890625,
+  "n": 256
+}

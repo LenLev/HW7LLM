@@ -1,0 +1,14 @@
+{
+  "run": "student_n1024_lr5e5",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/student_runs/n1024_lr5e5",
+  "samples": 1024,
+  "learning_rate": 5e-05,
+  "epochs": 3,
+  "quality": 0.585814576048951,
+  "intent_accuracy": 0.76953125,
+  "slot_micro_f1": 0.4020979020979021,
+  "frame_exact_match": 0.30078125,
+  "valid_json_rate": 0.9921875,
+  "n": 256
+}

@@ -1,0 +1,9 @@
+{
+  "best_run": "student_n1024_lr2e5",
+  "student_quality": 0.5955286777583187,
+  "baseline_quality": 0.18141221658711218,
+  "teacher_quality": 0.5755266152309059,
+  "fraction_of_teacher": 1.0347543658243987,
+  "reaches_90_percent": true,
+  "beats_baseline": true
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "run": "awq_asym_unsupported",
+    "method": "AWQ",
+    "bits": 4,
+    "group_size": 128,
+    "symmetric": false,
+    "calibration": "MASSIVE train, 128 x 1024 tokens",
+    "quantization_completed": true,
+    "evaluation_completed": false,
+    "error": "ValueError: Decompression of packed zero points is currently not supported",
+    "package": "compressed-tensors==0.12.2",
+    "resolution": "The main comparisons use symmetric quantization supported by the original evaluator. No quality metric is reported for this failed evaluation."
+  },
+  {
+    "run": "smoothquant_05_initial_loading",
+    "quantization_completed": true,
+    "error": "RuntimeError: Only Tensors of floating point and complex dtype can require gradients",
+    "package": "transformers==4.55.2",
+    "resolution": "Freeze parameters before loading integer tensors via a scoped compatibility wrapper. Original decompression, activation quantization, generation and metrics are retained. The saved checkpoint is reused for evaluation.",
+    "log": "logs/smoothquant-int8-loading-failed.log"
+  },
+  {
+    "run": "preliminary_sampling",
+    "error": "Transformers 4.55.2 replaced global GenerationConfig defaults with Qwen model defaults, enabling sampling despite do_sample=False in the supplied config.",
+    "resolution": "Pass use_model_defaults=False and do_sample=False directly to generate. Regression check verifies the effective generation config. Reevaluate every saved checkpoint with greedy decoding; preliminary metrics are excluded from the report.",
+    "archive": "artifacts_compression_hw/preliminary_sampling"
+  }
+]

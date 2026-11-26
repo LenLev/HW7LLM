@@ -1,0 +1,22 @@
+{
+  "run": "gptq_keep_edges",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/gptq_keep_edges",
+  "configuration": {
+    "name": "gptq_keep_edges",
+    "method": "gptq",
+    "calibration": "massive",
+    "bits": 4,
+    "group_size": 128,
+    "symmetric": true,
+    "samples": 128,
+    "keep_edges": true
+  },
+  "size_gib": 1.97540183365345,
+  "quality": 0.18112768308080807,
+  "intent_accuracy": 0.24609375,
+  "slot_micro_f1": 0.11616161616161616,
+  "frame_exact_match": 0.03125,
+  "valid_json_rate": 0.44921875,
+  "n": 256
+}

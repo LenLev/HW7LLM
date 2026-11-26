@@ -1,0 +1,20 @@
+{
+  "best_run": "student_n1024_lr2e5",
+  "files": {
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "config.json": "8ea70188a22a787bdda84e7a3c186438ea9fd5f6ccd6898fb748ad9498245325",
+    "generation_config.json": "a11456f04db85ae8010eca3b91c5df7c9a49261571c3e62ae7d88b3189a55c30",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model-00001-of-00004.safetensors": "1927b234a9df04e04967ffd6ebb8be1dbf2dd57ed34a01ddfb0b8dc2bd363e8d",
+    "model-00002-of-00004.safetensors": "82fd6e94ae7e7f7d0780776343fcb503c9aebab3f0e032284a8e7364e886c716",
+    "model-00003-of-00004.safetensors": "bcd093bab4c1c5b14d76076e232d5243315e3d669730202d56646f5740cea02e",
+    "model-00004-of-00004.safetensors": "3db3358df0ada4ced32f9ebf731f70222a83fe779e2e06bd9dadc9dd750c5d30",
+    "model.safetensors.index.json": "5932ab5f50cf6207f49ca715b6c855b266b025c19f0d2e3679a0555cd3852b91",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+    "training_args.bin": "66482ff4a75b7b1fbbb71d37556ce441f05ff490c1131866d63f38628010270a",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}

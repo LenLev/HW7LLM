@@ -1,0 +1,21 @@
+{
+  "run": "smoothquant_08",
+  "decoding": "greedy",
+  "path": "artifacts_compression_hw/quantized/smoothquant_08",
+  "configuration": {
+    "name": "smoothquant_08",
+    "method": "smoothquant",
+    "calibration": "massive",
+    "bits": 8,
+    "symmetric": true,
+    "samples": 128,
+    "alpha": 0.8
+  },
+  "size_gib": 2.473033331334591,
+  "quality": 0.1842705754950495,
+  "intent_accuracy": 0.26953125,
+  "slot_micro_f1": 0.09900990099009901,
+  "frame_exact_match": 0.03515625,
+  "valid_json_rate": 0.43359375,
+  "n": 256
+}
